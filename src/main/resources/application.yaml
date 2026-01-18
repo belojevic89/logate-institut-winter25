@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: Winter 25
+  profiles:
+    active: default
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/biblioteka
+    username: root
+    password: root1234!
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    show-sql: true
+
+server:
+  port: 8090
+
+logging:
+  level:
+    org.springframework.com: DEBUG
+    com.logate.institut.winter25: DEBUG
+
+
+custom:
+  username: sradenovic
+  password: Aa123456!
+  age: 33
+  url: https://fakestoreapi.com/
+  token: dadsadKSJDSJD232eqvsac
+
+fakestore:
+  url: https://fakestoreapi.com/
